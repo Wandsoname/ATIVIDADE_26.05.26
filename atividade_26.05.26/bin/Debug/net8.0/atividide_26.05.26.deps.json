@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "atividide_26.05.26/1.0.0": {
+        "runtime": {
+          "atividide_26.05.26.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "atividide_26.05.26/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
