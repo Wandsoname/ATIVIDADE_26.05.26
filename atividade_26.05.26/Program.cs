@@ -64,7 +64,9 @@ Console.WriteLine("");
 Console.WriteLine(new string('-',50));
 Console.WriteLine("");
 
+
 for (int i = 0; i < catalogo.Count; i++)
 {
-Console.WriteLine(catalogo[i]);
+int indice = catalogo.IndexOf(catalogo[i]);
+Console.WriteLine($"posição {indice} {catalogo[i]}");
 }

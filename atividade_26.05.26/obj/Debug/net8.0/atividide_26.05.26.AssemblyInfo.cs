@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("atividide_26.05.26")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+36e8636156b9ce1ab521e355aac4c833200a4ce4")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+107f1635714abb40f4febbfd4b992c77ac8a9177")]
 [assembly: System.Reflection.AssemblyProductAttribute("atividide_26.05.26")]
 [assembly: System.Reflection.AssemblyTitleAttribute("atividide_26.05.26")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
