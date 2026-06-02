@@ -12,3 +12,4 @@ C:\Users\09896869499\Documents\ATIVIDADE_26.05.2026\atividade_26.05.26\obj\Debug
 C:\Users\09896869499\Documents\ATIVIDADE_26.05.2026\atividade_26.05.26\obj\Debug\net8.0\atividide_26.05.26.pdb
 C:\Users\09896869499\Documents\ATIVIDADE_26.05.2026\atividade_26.05.26\obj\Debug\net8.0\atividide_26.05.26.genruntimeconfig.cache
 C:\Users\09896869499\Documents\ATIVIDADE_26.05.2026\atividade_26.05.26\obj\Debug\net8.0\ref\atividide_26.05.26.dll
+C:\Users\09896869499\Documents\ATIVIDADE_26.05.2026\atividade_26.05.26\obj\Debug\net8.0\atividide_26.05.26.sourcelink.json

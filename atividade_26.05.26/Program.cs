@@ -3,9 +3,9 @@
 // OK 2.Mostrar na Tela (Início): Use um laço foreach para listar esses três produtos no console.
 // OK 3.Mudar a Lista (Inserir e Remover): * Adicione o item "Pizza Quatro Queijos" exatamente no início da lista (índice 0).
 // OK 1. Remova o item "Refrigerante Artesanal" buscando diretamente pelo nome dele.
-// 4.Buscar e Validar:
-// 1. Verifique se "Batata Rústica" está na lista (retornando True ou False).
-// 2. Descubra e mostre qual é a posição (índice) atual da "Pizza Quatro Queijos".
+// OK 4.Buscar e Validar:
+// ok 1. Verifique se "Batata Rústica" está na lista (retornando True ou False).
+// ok 2. Descubra e mostre qual é a posição (índice) atual da "Pizza Quatro Queijos".
 // 5.Mostrar na Tela (Final) e Contar: Use um laço for tradicional para exibir a lista atualizada com seus respectivos índices e, no fim, mostre
 // o total de itens usando a propriedade Count.
 
@@ -50,3 +50,21 @@ Console.WriteLine("");
 Console.WriteLine("DIGITE O NOME DO PRODUTO PARA VERIFICAR SE TEMOS");
 bool existe = catalogo.Contains(Console.ReadLine()!);
 Console.WriteLine(existe);
+
+Console.WriteLine("");
+Console.WriteLine(new string('-',50));
+Console.WriteLine("");
+
+Console.WriteLine("");
+Console.WriteLine("digite o nome 'Pizza Quatro Queijos' para saber onde está o indice");
+int posicao = catalogo.IndexOf(Console.ReadLine()!);
+Console.WriteLine(posicao);
+
+Console.WriteLine("");
+Console.WriteLine(new string('-',50));
+Console.WriteLine("");
+
+for (int i = 0; i < catalogo.Count; i++)
+{
+Console.WriteLine(catalogo[i]);
+}
